@@ -1,0 +1,16 @@
+C:\Users\victo\OneDrive\Documents\Trabalho\Faculdade\SaraivaAP2\src\adapter\DatabaseStorage.java
+C:\Users\victo\OneDrive\Documents\Trabalho\Faculdade\SaraivaAP2\src\adapter\PersistInterface.java
+C:\Users\victo\OneDrive\Documents\Trabalho\Faculdade\SaraivaAP2\src\crawler\CrawledPrice.java
+C:\Users\victo\OneDrive\Documents\Trabalho\Faculdade\SaraivaAP2\src\crawler\HtmlPriceExtractor.java
+C:\Users\victo\OneDrive\Documents\Trabalho\Faculdade\SaraivaAP2\src\crawler\PriceExtractor.java
+C:\Users\victo\OneDrive\Documents\Trabalho\Faculdade\SaraivaAP2\src\domain\EntityInterface.java
+C:\Users\victo\OneDrive\Documents\Trabalho\Faculdade\SaraivaAP2\src\domain\Price.java
+C:\Users\victo\OneDrive\Documents\Trabalho\Faculdade\SaraivaAP2\src\domain\Product.java
+C:\Users\victo\OneDrive\Documents\Trabalho\Faculdade\SaraivaAP2\src\domain\ProductLink.java
+C:\Users\victo\OneDrive\Documents\Trabalho\Faculdade\SaraivaAP2\src\Main.java
+C:\Users\victo\OneDrive\Documents\Trabalho\Faculdade\SaraivaAP2\src\service\BaseService.java
+C:\Users\victo\OneDrive\Documents\Trabalho\Faculdade\SaraivaAP2\src\service\CrawlerService.java
+C:\Users\victo\OneDrive\Documents\Trabalho\Faculdade\SaraivaAP2\src\service\PriceService.java
+C:\Users\victo\OneDrive\Documents\Trabalho\Faculdade\SaraivaAP2\src\service\ProductService.java
+C:\Users\victo\OneDrive\Documents\Trabalho\Faculdade\SaraivaAP2\src\service\ServiceInterface.java
+C:\Users\victo\OneDrive\Documents\Trabalho\Faculdade\SaraivaAP2\src\utils\GenerateValue.java

@@ -1,0 +1,16 @@
+domain\EntityInterface.class
+service\BaseService.class
+service\PriceService.class
+adapter\PersistInterface.class
+service\CrawlerService.class
+service\ServiceInterface.class
+crawler\HtmlPriceExtractor.class
+domain\Price.class
+Main.class
+domain\ProductLink.class
+crawler\CrawledPrice.class
+service\ProductService.class
+utils\GenerateValue.class
+domain\Product.class
+crawler\PriceExtractor.class
+adapter\DatabaseStorage.class
